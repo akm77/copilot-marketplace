@@ -20,6 +20,7 @@ copilot plugin install beads@akm77-marketplace
 | Plugin | Description |
 |--------|-------------|
 | [beads](https://github.com/akm77/beads-copilot-plugin) | AI-supervised issue tracker for coding workflows. Full-featured Copilot CLI adaptation of the [beads](https://github.com/gastownhall/beads) Claude Code plugin. |
+| [template-bridge](https://github.com/akm77/template-bridge-copilot) | Unified Superpowers+Beads workflow with specialist catalog. Adaptation of [template-bridge](https://github.com/maslennikov-ig/template-bridge) for Copilot CLI. |
 
 ## Adding Plugins
 

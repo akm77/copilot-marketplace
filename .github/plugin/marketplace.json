@@ -16,6 +16,15 @@
         "source": "github",
         "repo": "akm77/beads-copilot-plugin"
       }
+    },
+    {
+      "name": "template-bridge",
+      "description": "Unified Superpowers+Beads workflow with specialist catalog (Context7 Skills + awesome-copilot) for disciplined development.",
+      "version": "1.0.0",
+      "source": {
+        "source": "github",
+        "repo": "akm77/template-bridge-copilot"
+      }
     }
   ]
 }
