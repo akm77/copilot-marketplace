@@ -1,0 +1,22 @@
+{
+  "name": "akm77-marketplace",
+  "metadata": {
+    "description": "Copilot CLI plugins by akm77",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "akm77",
+    "email": ""
+  },
+  "plugins": [
+    {
+      "name": "beads",
+      "description": "AI-supervised issue tracker for coding workflows. Manage tasks, discover work, and maintain context with simple CLI commands.",
+      "version": "1.0.0",
+      "source": {
+        "source": "github",
+        "repo": "akm77/beads-copilot-plugin"
+      }
+    }
+  ]
+}
