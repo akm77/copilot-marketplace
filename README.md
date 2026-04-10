@@ -1,5 +1,7 @@
 # copilot-marketplace
 
+**English** | [Русский](README.ru.md)
+
 A GitHub Copilot CLI plugin marketplace by [akm77](https://github.com/akm77).
 
 ## Usage
